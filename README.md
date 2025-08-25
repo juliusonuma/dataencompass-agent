@@ -1,5 +1,18 @@
-README PUBLIC
 DataEncompass Agent
+# DataEncompass Agent
+
+![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![Build](https://img.shields.io/badge/build-passing-brightgreen.svg)
+
+A lightweight log collection and forwarding agent with **demo mode** for safe testing.
+
+## Features
+- Collects logs from syslog source
+- Forwards logs to Splunk HTTP Event Collector (HEC)
+- 🔒 **Demo mode** for console-only simulation (no Splunk traffic)
+- Switch between demo and real mode with one flag
+
 
 A lightweight log collection and forwarding agent with demo mode for safe testing.
 
