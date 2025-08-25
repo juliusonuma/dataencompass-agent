@@ -1,0 +1,15 @@
+source:
+  type: syslog
+  host: 127.0.0.1
+  port: 514
+
+destination:
+  type: splunk
+  host: 127.0.0.1
+  port: 8088
+  token: YOUR_SPLUNK_HEC_TOKEN
+
+# Safety switch
+demo_mode: true
+mode:
+  demo: true   # true = safe demo, false = real Splunk send
